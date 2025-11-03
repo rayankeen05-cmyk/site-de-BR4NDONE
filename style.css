@@ -1,0 +1,40 @@
+body {
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  color: white;
+  font-family: 'Poppins', Arial, sans-serif;
+  text-align: center;
+  padding: 50px;
+  margin: 0;
+}
+
+header h1 {
+  font-size: 2em;
+}
+
+.nom {
+  color: #00bfff;
+  font-weight: bold;
+}
+
+button {
+  background-color: #00bfff;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 8px;
+  font-size: 16px;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-top: 20px;
+}
+
+button:hover {
+  background-color: #0099cc;
+  transform: scale(1.05);
+}
+
+footer {
+  margin-top: 80px;
+  font-size: 0.9em;
+  opacity: 0.8;
+}
